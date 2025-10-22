@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+}
+.header{
+    display: flex;
+   gap: 5rem;
+   height: 10%;
+   justify-content: space-around;
+
+}
+.header-nav{
+    display: flex;
+   
+}
+li{
+    text-decoration: none;
+}
+ul{
+ display: flex;
+ gap: 2rem;
+}
+.image1{
+display: flex;
+
+}
+.groupimage{
+  display: flex;
+  gap: 10px;
+  position: relative;
+  left: 4rem;
+  
+}
+.section1{
+    display: flex;
+    gap:2rem;
+    justify-content: center;
+}
